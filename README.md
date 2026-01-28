@@ -4,7 +4,9 @@ This project explores and analyzes patient vital sign data using Python to ident
 
 Project Overview
 
-Patient vital signs such as heart rate, blood pressure, temperature, and oxygen saturation provide essential insight into physiological status. This notebook processes structured vital sign data to:
+Patient vital signs such as heart rate, blood pressure, temperature, and oxygen saturation provide essential insight into physiological status. 
+
+This notebook processes structured vital sign data to:
 
 Clean and prepare raw clinical-style data
 
@@ -18,5 +20,5 @@ Demonstrate foundational biomedical data analysis workflows
 
 This project is designed for educational and research skill-building purposes in biomedical data science.
 
-This was a interactive class project completed in Visualization and Unstructured Data Analysis class.
+This was an interactive class project completed in Visualization and Unstructured Data Analysis class.
 
